@@ -3,7 +3,7 @@
 I've created a **complete, fully functional Smart Semantic Search Engine** in a single HTML file. Here's everything included:
 
 
-## NexusAI - Smart Semantic Search Engine
+## NexusAI - Smart Semantic Search Engine 
  
   
 ### Features Included:
