@@ -7,7 +7,7 @@ I've created a **complete, fully functional Smart Semantic Search Engine** in a 
  
   
 ### Features Included:
-
+ 
 | Feature | Description |
 |---|---|
 | **Semantic Search Interface** | Natural language query input with smart placeholder hints |
